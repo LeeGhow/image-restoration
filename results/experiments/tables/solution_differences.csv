@@ -1,0 +1,11 @@
+Image,Problem,Solution Difference,SD Converged,CG Converged
+kodim02,denoising,3.291172004740647e-07,True,True
+kodim02,deblurring,0.0028172540683129048,False,True
+kodim04,denoising,3.9255048039524823e-07,True,True
+kodim04,deblurring,0.00367121410646986,False,True
+kodim05,denoising,3.093129023929139e-07,True,True
+kodim05,deblurring,0.008575827147896765,False,True
+kodim13,denoising,2.401746707599838e-07,True,True
+kodim13,deblurring,0.006664594555516142,False,True
+kodim23,denoising,4.1845500049833677e-07,True,True
+kodim23,deblurring,0.004205928225830358,False,True
